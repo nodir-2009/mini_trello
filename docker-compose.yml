@@ -1,0 +1,8 @@
+services:
+  doska:
+    build: .
+    image: doska-app
+    container_name: doska
+    ports:
+      - "8080:80"
+    restart: unless-stopped
